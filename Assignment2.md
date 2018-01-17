@@ -11,7 +11,8 @@ As a biller, I can bill the consumer based on his meter readings.
 As a tarrif changer, I can change the tariff plan for a particular consumer type.
 As a cashier, I can accept payment in cash at the counter from the consumer and enter it against the date and time in the database.
 As an admin I can view any of the data and the Snapshots of events in the database according to the timeline. I can also perform all other functions.
-## 2. Bugs: ### there's really no difference between a bug and a new feature -- each describes something different that a user wants -- bugs are also put on the Scrum product backlog and will be updated shortly with the implementation. 
+## 2. Bugs:
+There's really no difference between a bug and a new feature -- each describes something different that a user wants -- bugs are also put on the Scrum product backlog and will be updated shortly with the implementation. 
 ## 3. Technical work: 
 Install Java and Apache Tomcat 7.0 on your system.
 ## 4. Knowledge acquisition:
