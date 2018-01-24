@@ -23,7 +23,7 @@ Install Java and Apache Tomcat 7.0 on your system.
 
 # Use Cases:
 ## Users:
-### Operator
-### Meter Reading Operator
-### Billing Clerk
-### Cashier
+### 1. Operator
+### 2. Meter Reading Operator
+### 3. Billing Clerk
+### 4. Cashier
