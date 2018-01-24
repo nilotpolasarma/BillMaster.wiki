@@ -8,6 +8,7 @@ Attributes:
 2. Consumer Name(cname)
 3. Consumer Address(caddr)
 4. Consumer Type(ctype)
+
 Operations:
 1. Bill()
 2. Tarrif Change()
@@ -22,6 +23,7 @@ Attributes:
 2. User Name(uname)
 3. Designation(udesig)
 4. User Type(utype)
+
 Operations:
 1. Add()
 2. Remove()
@@ -35,6 +37,7 @@ Operations:
 3. Date and time of Event(eventdate)
 4. Dateand time of Entry(entrydate)
 5. id of Enterer(uid)
+
 Operations: 
 1. Enter()
 2. Cancel()
