@@ -1,4 +1,4 @@
-# Edited Product Backlog
+# Edited / Highlighted Product Backlog(Nouns are highlighted)
 As a __customer__ of the billed service, I can view my history of information that includes the __meter reading__ of all my previous billings and the number of times I have changed my __load__ and my __consumer type__. (high business value, high risk, size of .48GB per __consumer__ for a period of 10 years) As a __meter reader__, I can enter the __meter readings__ of all the readings I took against the __date of reading__ from meter and the __date of entering__ the meter readings in the database.(mediocre business value, high risk, size of .48GB per consumer for a period of 10 years) As a __biller__, I can bill the consumer based on his meter readings. As a __tarrif changer__, I can change the tariff plan for a particular __consumer type__. As a __cashier__, I can accept payment in cash at the counter from the consumer and enter it against the date and time in the database. As an __admin__ I can view any of the data and the Snapshots of events in the database according to the timeline. I can also perform all other functions.
 Class Diagram
 State Diagram
