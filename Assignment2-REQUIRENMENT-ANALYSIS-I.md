@@ -1,6 +1,9 @@
 # Stakeholder Identification:
 
-All the stakeholders interested in the product are the utility service provider, the two people working on the project, the consumers of the utility service provider who shall receive their service through the interface.
+All the stakeholders interested in the product are 
+### the utility service provider, 
+### the two people working on the project, 
+### the consumers of the utility service provider who shall receive their service through the interface.
 
 # Product Backlog:
  We are doing Agile Model so we are going to follow the steps for a Scrum Backlog. A typical Scrum backlog comprises the following different types of items:
