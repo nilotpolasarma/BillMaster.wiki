@@ -27,3 +27,4 @@ Install Java and Apache Tomcat 7.0 on your system.
 ### 2. Meter Reading Operator
 ### 3. Billing Clerk
 ### 4. Cashier
+[Use Case Diagram](https://github.com/nilotpolasarma/BillMaster/blob/master/Use%20Cases.pdf)
