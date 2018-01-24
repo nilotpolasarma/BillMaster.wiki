@@ -18,9 +18,9 @@ Install Java and Apache Tomcat 7.0 on your system.
 ## 4. Knowledge acquisition:
  We have looked through various frameworks and have decided on using MVC spring. We intend to use Eclipse JEE for the coding part with the inclusion of Maven.
 
-#Use Cases:
-##Users:
-###Operator
-###Meter Reading Operator
-###Billing Clerk
-###Cashier
+# Use Cases:
+## Users:
+### Operator
+### Meter Reading Operator
+### Billing Clerk
+### Cashier
