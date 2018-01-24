@@ -3,12 +3,18 @@ As a __customer__ of the billed service, I can view my history of information th
 
 ## Class Diagram
 
-# Consumer
-Attributes: 
-1. Consumer Id(cid)
-2. Consumer Name(cname)
-3. Consumer Address(caddr)
-4. Consumer Type(ctype)
+|# Consumer                |
+----------------------------
+|Attributes:               |
+----------------------------
+|1. Consumer Id(cid)       |
+----------------------------
+|2. Consumer Name(cname)   |
+----------------------------
+|3. Consumer Address(caddr)|
+----------------------------
+|4. Consumer Type(ctype)   |
+----------------------------
 
 Operations:
 1. Bill()
