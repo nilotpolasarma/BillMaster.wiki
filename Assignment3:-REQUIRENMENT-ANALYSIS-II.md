@@ -49,14 +49,3 @@ Operations:
 1. Enter()
 2. Cancel()
 
-# Status
-Attributes: 
-1. Last Bill
-2. New Bill
-
-Operations: 
-1. Add()
-2. Delete()
-
-State Diagram
-Activity Diagram
